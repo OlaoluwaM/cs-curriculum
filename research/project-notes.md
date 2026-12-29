@@ -73,7 +73,8 @@ earlier drafts. Use [curriculum.typ](../curriculum.typ) for the current plan.
 - **Audience.** The plan is written for one learner, its author. The
   "Start here" paragraph was removed for that reason.
 - **Listings.** Ten fixes from the [book check](book-verification.md)
-  were applied, with four cross-references between core books.
+  were applied, with four cross-references between core books. The
+  PostgreSQL note (fix 9) was then withdrawn, so nine remain.
 - **Structure.** The guide has a core section, a branches section and
   notes grouped by subject. Each branch names the subjects it should follow. The column is
   "Primary resource" so a cell can name a book and its practice.
@@ -106,9 +107,19 @@ Open questions:
   [Teach Yourself CS](https://teachyourselfcs.com/#languages), whose pick is
   *Crafting Interpreters*. PLAI sets parsing aside and has no bytecode or
   code generation. Nand to Tetris ch. 7–11 is the optional supplement.
-  *Crafting Interpreters* was checked from its contents page only.
+  A later audit rated *Crafting Interpreters* "meets with gaps": it has no
+  static types, optimization or native code. See the book check.
+- **Essentials of Compilation.** Added on 29 December 2026 as a second
+  optional supplement to the Compilers branch, at the learner's request.
+  Siek's Racket edition compiles a Racket subset to x86-64 and covers
+  register allocation, garbage collection and typing, which *Crafting
+  Interpreters* skips. The free PDF is in the author's repository. The
+  reference compiler is for instructors only. Read from its repository
+  and chapter list. Not given the full check.
 - **How to Solve It.** Added as an algorithms note at the learner's request,
-  following Teach Yourself CS. It fills no coverage gap. Not checked.
+  following Teach Yourself CS. It fills no coverage gap. A later audit
+  rated it "meets with gaps": research support for reading it alone is
+  weak, and its body was not read. See the book check.
 - **Chapter ranges.** Proposed in the book check. Not adopted.
 
 ## Keeping the guide current

@@ -2,7 +2,7 @@
 
 29 December 2026 · Check of [the guide](../curriculum.pdf) v0.1.0 · [Earlier coverage audit](chapter-audit.md) · [Why these books](book-selection.md)
 
-**One book meets its slot outright, twelve meet it with named gaps, and one does not meet it alone.** Hefferon meets. *Programming Languages: Application and Interpretation* teaches semantics and types well but leaves about half of the programming-languages core untouched. Two supplements also fall short as listed: the probability on-ramp, and the rule that the security course can replace the security book. Ten listing fixes were applied to the guide on 29 December 2026. No book needs replacing on this evidence.
+**One book meets its slot outright, twelve meet it with named gaps, and one does not meet it alone.** Hefferon meets. *Programming Languages: Application and Interpretation* teaches semantics and types well but leaves about half of the programming-languages core untouched. Two supplements also fall short as listed: the probability on-ramp, and the rule that the security course can replace the security book. Ten listing fixes were applied to the guide on 29 December 2026. One, the PostgreSQL note, was withdrawn the same day. No book needs replacing on this evidence.
 
 The earlier audit went area by area and asked where material was available. This one goes book by book and asks whether each book does the job its slot gives it.
 
@@ -54,7 +54,7 @@ The earlier audit went area by area and asked where material was available. This
 
 ## Listing fixes
 
-**All ten were applied to [the guide](../curriculum.typ) on 29 December 2026.** Principle 5 allows broken listings and blocking prerequisites to be fixed without waiting for study experience.
+**All ten were applied to [the guide](../curriculum.typ) on 29 December 2026. Fix 9 was withdrawn later that day at the learner's request, so nine remain.** Principle 5 allows broken listings and blocking prerequisites to be fixed without waiting for study experience.
 
 1. **CS:APP: name the North American edition (ISBN 0-13-409266-X).** The authors' [errata page](https://csapp.cs.cmu.edu/3e/errata.html) says of the Global Edition: "the publisher arranged for the generation of a different set of practice and homework problems in the global edition. The person doing this didn't do a very good job, and so these problems and their solutions have many errors. We have not created an errata for this edition." Practice problems with solutions are the book's main self-check. The authors' [blog](http://csappbook.blogspot.com/) (2 June 2026) also says a fourth edition "should be available in the Spring of 2027". A learner who reaches slot 7 after that should check which edition is current before buying.
 2. **Probability: restore OpenIntro §3.2.** The listed sections skip the only place in the on-ramp that teaches joint, marginal and conditional distributions, which is a CS Core topic. Bernoulli, geometric and binomial distributions are in OpenIntro chapter 4, which is not listed.
@@ -64,7 +64,7 @@ The earlier audit went area by area and asked where material was available. This
 6. **Nand to Tetris: use the 2nd edition book and the web IDE.** The [course page](https://www.nand2tetris.org/course) says its free chapters are "mostly from the book's 1st edition".
 7. **PLAI: name the SMoL Tutor.** The book opens by sending the reader to an external tutor first and leaves mutation and heap material to it.
 8. **Kurose and Ross: two small notes.** The 9th edition dropped the peer-to-peer section. The authors keep it as a free PDF on their [retired material page](https://gaia.cs.umass.edu/kurose_ross/retired.php). For the reliable transport lab, use the "lab only" download. The auditor found solution files inside the other one.
-9. **Databases: use PostgreSQL.** The authors' in-browser SQL tool ran SQLite 3.22.0 when tested on 29 December 2026 and failed on window ranking, `rollup`, `full outer join`, `> some` and `grant`, all of which the SQL chapters teach.
+9. **Databases: use PostgreSQL.** *Withdrawn. The note is no longer in the guide. The finding stands.* The authors' in-browser SQL tool ran SQLite 3.22.0 when tested on 29 December 2026 and failed on window ranking, `rollup`, `full outer join`, `> some` and `grant`, all of which the SQL chapters teach.
 10. **Modern C: name the chapters.** Pointers are split across three places. "As needed" should read chapters 1–7, 11 and 13 (auditor's proposal). CS:APP's preface also expects structs, strings, bit operations, formatted I/O and compiling on Linux.
 
 ## What the learner brings
@@ -117,6 +117,34 @@ Added 29 December 2026, after the main check. Two free texts written for computi
 **Still open.** Exponential and uniform distributions as calculations, continuous joint distributions, maximum likelihood and maximum a posteriori. In Tsun these are §§4.1–4.2, 5.2, 7.1–7.2 and 7.4–7.5, and all need calculus. Sections 5.2 and 7.1–7.2 have no exercise sets. The University of Washington course posts section handouts with worked solutions, which is the best extra practice found.
 
 **Not checked.** Blitzstein and Hwang could not be reached. Bertsekas and Tsitsiklis and Pishro-Nik were judged from their own pages only.
+
+## Later additions check
+
+Two resources joined the guide on 29 December 2026 after the main check: *Crafting Interpreters* for a Compilers branch, and *How to Solve It* as an algorithms note. Both then got the same audit as the other books. Claims marked "auditor" were not rechecked.
+
+### Crafting Interpreters (Nystrom): meets with gaps
+
+Read: the introduction and chapter 2 in full, parts of about 12 other chapters, and a search of the whole source (auditor).
+
+- **Does the branch's job.** The reader builds a scanner, a parser, a bytecode compiler, a virtual machine and a mark-sweep garbage collector by hand. The core's programming languages book covers none of these.
+- **Is not a full compilers course.** No static types: "A static type system is a ton of work to learn and implement. Skipping it gives you a simpler language and a shorter book." No optimization passes: "We're mostly going to hop over that rathole in this book." No native code, register allocation or parser generators (auditor).
+- **Standard.** CS2023 puts Syntax Analysis, Code Generation and Run-time Systems in Non-core. Only Language Translation and Execution has CS Core topics. So this material is elective by the standard, which fits a branch.
+- **Feedback.** 95 challenges (auditor's count). The author's [answers folder](https://github.com/munificent/craftinginterpreters/tree/master/note/answers) covers chapters 1–21 and 23–29, with none for chapters 22 and 30. The repository's README invites readers to run its test suite on their own implementation.
+- **Prerequisites.** For the Java half: "If you know another object-oriented language, like C# or C++, you can muddle through." The C half needs comfort with pointers, which CS:APP and Modern C supply. No core book teaches object-oriented programming, so that comes from the learner.
+- **Overlap.** Chapters 7–13 largely repeat ideas from the programming languages core book, in Java (auditor's inference from contents).
+- **Time.** No author estimate. Reader reports run from 40 hours to six months of part-time work (three sources). The auditor's guess is 60–100 hours.
+- **Supplement.** Nand to Tetris chapters 7–8 translate virtual machine code into assembly, the one step this book never takes. The auditor would do them after the book and thinks they deserve more than "optional".
+- **Reviews.** Five blogs and several Hacker News threads, no academic review. Praise for the writing is unanimous. Three sources call it light on theory.
+
+### How to Solve It (Pólya): meets with gaps
+
+Read: the two-page checklist, the contents and a foreword only. The body was not available (auditor).
+
+- **What it is.** A short method in four phases, then a long dictionary of heuristics, then a small problem set with hints and solutions. One review counts 19 problems (unconfirmed). It has no algorithm problems and leans on geometry (auditor, from contents and reviews).
+- **Evidence is weak for reading it alone.** Schoenfeld's 1992 [review](https://faculty.tarleton.edu/brawner/wp-content/uploads/sites/11/2023/02/Schoenfeld_MathThinking.pdf) says the strategies' characterizations "were descriptive rather than prescriptive", though "the evidence appears to have turned in Pólya's favor over the past decade". Sweller, Clark and Kirschner (2010) [write](https://files.eric.ed.gov/fulltext/EJ909939.pdf) that "There is no body of research based on randomized, controlled experiments" showing that teaching such strategies improves problem solving. They recommend worked examples and subject knowledge. Both quotes were confirmed in the papers. No study of self-study reading was found.
+- **Placement.** The auditor would move it to Logic and proof, where proofs are first written. That is an inference. Teach Yourself CS attaches it to algorithms.
+- **Listing.** ISBN 978-0-691-16407-6, Princeton University Press, 2014, 288 pages ([Open Library](https://openlibrary.org/isbn/9780691164076)). The publisher's page refused automated requests and was not fetched.
+- **Role.** Optional companion. It is unlikely by itself to make an algorithms text feel less proof-heavy (auditor's inference).
 
 ## Gaps one book leaves and another fills
 
