@@ -65,7 +65,7 @@ The earlier audit went area by area and asked where material was available. This
 7. **PLAI: name the SMoL Tutor.** The book opens by sending the reader to an external tutor first and leaves mutation and heap material to it.
 8. **Kurose and Ross: two small notes.** The 9th edition dropped the peer-to-peer section. The authors keep it as a free PDF on their [retired material page](https://gaia.cs.umass.edu/kurose_ross/retired.php). For the reliable transport lab, use the "lab only" download. The auditor found solution files inside the other one.
 9. **Databases: use PostgreSQL.** *Withdrawn. The note is no longer in the guide. The finding stands.* The authors' in-browser SQL tool ran SQLite 3.22.0 when tested on 29 December 2026 and failed on window ranking, `rollup`, `full outer join`, `> some` and `grant`, all of which the SQL chapters teach.
-10. **Modern C: name the chapters.** Pointers are split across three places. "As needed" should read chapters 1–7, 11 and 13 (auditor's proposal). CS:APP's preface also expects structs, strings, bit operations, formatted I/O and compiling on Linux.
+10. **Modern C: name the chapters.** Pointers are split across three places. "As needed" should read chapters 1–7, 11 and 13 (auditor's proposal). CS:APP's preface also expects structs, strings, bit operations, formatted I/O and compiling on Linux. *Superseded later that day: the guide now names King, with Kernighan and Ritchie as the fallback. See [resource checks](resource-checks.md).*
 
 ## What the learner brings
 

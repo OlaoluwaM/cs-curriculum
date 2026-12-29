@@ -103,6 +103,13 @@ Open questions:
 - **Databases.** Data life cycle, privacy and ownership were not found.
   Unverified for the same reason.
 - **Branches.** Formal methods and type theory are listed with no resource yet.
+  [Resource checks](resource-checks.md) holds a suggestion for type theory
+  (*Types and Programming Languages*, with PLFA as the alternative), which
+  is not decided. *Logic for Programmers* is now a note in the guide, as an
+  optional opener for formal methods.
+- **C before Computer systems.** King's *C Programming: A Modern Approach*
+  replaces *Modern C*, with Kernighan and Ritchie as the fallback. The
+  comparison is in the resource checks.
 - **Compilers branch.** Added on 29 December 2026 after a comparison with
   [Teach Yourself CS](https://teachyourselfcs.com/#languages), whose pick is
   *Crafting Interpreters*. PLAI sets parsing aside and has no bytecode or
