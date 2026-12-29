@@ -46,7 +46,7 @@ Start with the published objectives and compare how existing curricula
 teach them. Prefer one coherent book and its own sequence of exercises.
 Choose a course as primary when it fits the objectives and constraints
 better. Keep the mapping in the research notes. Add a supplement to the
-guide only after verifying that the primary resource leaves a specific
+curriculum only after verifying that the primary resource leaves a specific
 gap in coverage or practice. Keep other options in the research notes.
 Verify access to exercises and feedback outside enrollment. Reconsider
 the primary resource if it repeatedly requires supplements.

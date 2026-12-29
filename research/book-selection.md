@@ -1,6 +1,6 @@
 # Choosing the primary books
 
-28 December 2026 · [One-page guide](../curriculum.pdf)
+28 December 2026 · [One-page curriculum](../curriculum.pdf)
 
 Use the [chapter audit](chapter-audit.md) to check the scope of each subject and the [earlier university comparison](undergraduate-coverage.md) to judge depth. Use the selected author’s progression, exercises and feedback for study. Keep additional material optional unless the work actually depends on it.
 

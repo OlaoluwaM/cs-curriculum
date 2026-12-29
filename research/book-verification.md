@@ -1,8 +1,8 @@
 # Do the books meet the standard?
 
-29 December 2026 · Check of [the guide](../curriculum.pdf) v0.1.0 · [Earlier coverage audit](chapter-audit.md) · [Why these books](book-selection.md)
+29 December 2026 · Check of [the curriculum](../curriculum.pdf) v0.1.0 · [Earlier coverage audit](chapter-audit.md) · [Why these books](book-selection.md)
 
-**One book meets its slot outright, twelve meet it with named gaps, and one does not meet it alone.** Hefferon meets. *Programming Languages: Application and Interpretation* teaches semantics and types well but leaves about half of the programming-languages core untouched. Two supplements also fall short as listed: the probability on-ramp, and the rule that the security course can replace the security book. Ten listing fixes were applied to the guide on 29 December 2026. One, the PostgreSQL note, was withdrawn the same day. No book needs replacing on this evidence.
+**One book meets its slot outright, twelve meet it with named gaps, and one does not meet it alone.** Hefferon meets. *Programming Languages: Application and Interpretation* teaches semantics and types well but leaves about half of the programming-languages core untouched. Two supplements also fall short as listed: the probability on-ramp, and the rule that the security course can replace the security book. Ten listing fixes were applied to the curriculum on 29 December 2026. One, the PostgreSQL note, was withdrawn the same day. No book needs replacing on this evidence.
 
 The earlier audit went area by area and asked where material was available. This one goes book by book and asks whether each book does the job its slot gives it.
 
@@ -54,7 +54,7 @@ The earlier audit went area by area and asked where material was available. This
 
 ## Listing fixes
 
-**All ten were applied to [the guide](../curriculum.typ) on 29 December 2026. Fix 9 was withdrawn later that day at the learner's request, so nine remain.** Principle 5 allows broken listings and blocking prerequisites to be fixed without waiting for study experience.
+**All ten were applied to [the curriculum](../curriculum.typ) on 29 December 2026. Fix 9 was withdrawn later that day at the learner's request, so nine remain.** Principle 5 allows broken listings and blocking prerequisites to be fixed without waiting for study experience.
 
 1. **CS:APP: name the North American edition (ISBN 0-13-409266-X).** The authors' [errata page](https://csapp.cs.cmu.edu/3e/errata.html) says of the Global Edition: "the publisher arranged for the generation of a different set of practice and homework problems in the global edition. The person doing this didn't do a very good job, and so these problems and their solutions have many errors. We have not created an errata for this edition." Practice problems with solutions are the book's main self-check. The authors' [blog](http://csappbook.blogspot.com/) (2 June 2026) also says a fourth edition "should be available in the Spring of 2027". A learner who reaches slot 7 after that should check which edition is current before buying.
 2. **Probability: restore OpenIntro §3.2.** The listed sections skip the only place in the on-ramp that teaches joint, marginal and conditional distributions, which is a CS Core topic. Bernoulli, geometric and binomial distributions are in OpenIntro chapter 4, which is not listed.
@@ -64,14 +64,14 @@ The earlier audit went area by area and asked where material was available. This
 6. **Nand to Tetris: use the 2nd edition book and the web IDE.** The [course page](https://www.nand2tetris.org/course) says its free chapters are "mostly from the book's 1st edition".
 7. **PLAI: name the SMoL Tutor.** The book opens by sending the reader to an external tutor first and leaves mutation and heap material to it.
 8. **Kurose and Ross: two small notes.** The 9th edition dropped the peer-to-peer section. The authors keep it as a free PDF on their [retired material page](https://gaia.cs.umass.edu/kurose_ross/retired.php). For the reliable transport lab, use the "lab only" download. The auditor found solution files inside the other one.
-9. **Databases: use PostgreSQL.** *Withdrawn. The note is no longer in the guide. The finding stands.* The authors' in-browser SQL tool ran SQLite 3.22.0 when tested on 29 December 2026 and failed on window ranking, `rollup`, `full outer join`, `> some` and `grant`, all of which the SQL chapters teach.
-10. **Modern C: name the chapters.** Pointers are split across three places. "As needed" should read chapters 1–7, 11 and 13 (auditor's proposal). CS:APP's preface also expects structs, strings, bit operations, formatted I/O and compiling on Linux. *Superseded later that day: the guide now names King, with Kernighan and Ritchie as the fallback. See [resource checks](resource-checks.md).*
+9. **Databases: use PostgreSQL.** *Withdrawn. The note is no longer in the curriculum. The finding stands.* The authors' in-browser SQL tool ran SQLite 3.22.0 when tested on 29 December 2026 and failed on window ranking, `rollup`, `full outer join`, `> some` and `grant`, all of which the SQL chapters teach.
+10. **Modern C: name the chapters.** Pointers are split across three places. "As needed" should read chapters 1–7, 11 and 13 (auditor's proposal). CS:APP's preface also expects structs, strings, bit operations, formatted I/O and compiling on Linux. *Superseded later that day: the curriculum now names King, with Kernighan and Ritchie as the fallback. See [resource checks](resource-checks.md).*
 
 ## What the learner brings
 
 The preface of *How to Design Programs* says the second edition "drops the design of imperative programs" and that "this book does not teach Racket." Its teaching languages have no assignment, hash tables or debugger. For this learner that is not a gap. Professional work already supplies a general-purpose language, loops, dictionaries, exceptions and a debugger. The book's job here is the design method, and it does that job.
 
-Three later books lean on the same experience: *Algorithms Illuminated* (arrays and recursion), Nand to Tetris project 6 (file handling) and Kurose and Ross (one of C, C++, Java or Python). All are met by the learner. One consequence: the guide's line "Otherwise start with *How to Design Programs*" reads as an offer to people new to programming. A reviewer may judge the plan as a general guide unless it says who it is for.
+Three later books lean on the same experience: *Algorithms Illuminated* (arrays and recursion), Nand to Tetris project 6 (file handling) and Kurose and Ross (one of C, C++, Java or Python). All are met by the learner. One consequence: the curriculum's line "Otherwise start with *How to Design Programs*" reads as an offer to people new to programming. A reviewer may judge the plan as a general guide unless it says who it is for.
 
 ## Decisions for review
 
@@ -94,7 +94,7 @@ These are tradeoffs, not clear wins. Each names what is gained and lost.
 - CS2023 itself says the statistics core is meant for "basic definitions" and that programs may choose "non-calculus-based versions". On that reading the statistics book is adequate and the probability on-ramp is the weak part.
 - A calculus-based probability text would close the gap and would make calculus a prerequisite. No candidate was audited.
 
-**4. Parallel and distributed computing has no home.** *Decided 29 December 2026: no new core unit. Distributed systems is a branch, taken after databases, and the guide's Scope note says the area is partial in the core.* OSTEP covers coordination (locks, condition variables, semaphores) well. No book covers happens-before reasoning, safety and liveness as formal properties, scaling laws beyond Amdahl, message passing, or data-parallel programming. The area has 9 core hours. The earlier audit noted this. This check confirms no book closes it.
+**4. Parallel and distributed computing has no home.** *Decided 29 December 2026: no new core unit. Distributed systems is a branch, taken after databases, and the curriculum's Scope note says the area is partial in the core.* OSTEP covers coordination (locks, condition variables, semaphores) well. No book covers happens-before reasoning, safety and liveness as formal properties, scaling laws beyond Amdahl, message passing, or data-parallel programming. The area has 9 core hours. The earlier audit noted this. This check confirms no book closes it.
 
 ## Probability supplement check
 
@@ -110,7 +110,7 @@ Added 29 December 2026, after the main check. Two free texts written for computi
 | Checkable practice | 23 exercise sections with a worked solution under each problem. About 50 problems | 391 exercises with no public answers. About 500 inline question-and-answer pairs |
 | Standing | Its university calls it a "draft textbook". Almost no independent reviews | Cambridge University Press, 2024. One review found (SIGACT News, positive) |
 
-**Adopted in the guide.** Tsun §§2.3, 3.1–3.5, 4.3, 5.1, 5.3 (discrete parts), 5.7 and 9.4 replace the OpenIntro sections. This supersedes listing fix 2. *Introduction to Modern Statistics* stays as the primary resource.
+**Adopted in the curriculum.** Tsun §§2.3, 3.1–3.5, 4.3, 5.1, 5.3 (discrete parts), 5.7 and 9.4 replace the OpenIntro sections. This supersedes listing fix 2. *Introduction to Modern Statistics* stays as the primary resource.
 
 **Why Tsun.** Its answers can be checked without an instructor, and its discrete sections use no calculus. The cost is a thinner, less finished book.
 
@@ -120,7 +120,7 @@ Added 29 December 2026, after the main check. Two free texts written for computi
 
 ## Later additions check
 
-Two resources joined the guide on 29 December 2026 after the main check: *Crafting Interpreters* for a Compilers branch, and *How to Solve It* as an algorithms note. Both then got the same audit as the other books. Claims marked "auditor" were not rechecked.
+Two resources joined the curriculum on 29 December 2026 after the main check: *Crafting Interpreters* for a Compilers branch, and *How to Solve It* as an algorithms note. Both then got the same audit as the other books. Claims marked "auditor" were not rechecked.
 
 ### Crafting Interpreters (Nystrom): meets with gaps
 
@@ -335,7 +335,7 @@ ABET accredits programs, not reading lists. This maps the criteria to the plan a
 The plan asks reviewers which chapters give enough evidence of independent work. This check adds sharper questions.
 
 - **Chapter ranges.** The proposals above come from CS Core coverage and what courses assign. Are they the right ranges for Sipser, CS:APP, OSTEP, Kurose and Ross, and Silberschatz?
-- **Stars.** Three books mark core material as optional. Should the guide list which optional sections to keep?
+- **Stars.** Three books mark core material as optional. Should the curriculum list which optional sections to keep?
 - **Proofs without a grader.** Epp, Sipser and Hefferon give answers to compare against and nothing that reads the learner's own argument. Hefferon's own advice is to "try to find a knowledgeable person to work with you." What is the lightest way to get a proof read?
 - **The four decisions above.**
 

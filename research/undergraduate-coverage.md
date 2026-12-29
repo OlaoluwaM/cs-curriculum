@@ -7,12 +7,12 @@
 ## How to read the audit
 
 - **Breadth.** The [ACM, IEEE-CS and AAAI guidelines](https://csed.acm.org/) distinguish material for every CS graduate from deeper work chosen by a program. [CS2023, pp. 36–37](https://ieeecs-media.computer.org/media/education/reports/CS2023.pdf#page=36) expects the common topics across all 17 areas. The 270 instructional hours in Table 2 are neither a self-study budget nor a count of courses.
-- **Evidence.** I checked the guide’s stated work against the core tables and selected outcomes in each area. A named chapter or project establishes intended study. A linked book or course makes other material available. It does not establish that the learner will study it. A missing check says nothing about the learner’s current ability.
+- **Evidence.** I checked the curriculum’s stated work against the core tables and selected outcomes in each area. A named chapter or project establishes intended study. A linked book or course makes other material available. It does not establish that the learner will study it. A missing check says nothing about the learner’s current ability.
 - **Depth.** I compared the plan with six degree routes and the CS-specific ABET criteria. This is a curriculum review. It does not certify a degree, measure the learner or verify each individual topic. The gaps below are consequential examples. Closing them would still leave finer checks to make as each unit is specified.
 
 ## Which changes matter most?
 
-**Add instruction** where the guide expects someone to reason about security, ethics, accessible design and graphics with little preparation. Brief guided units tied to the service or graphics exercise are a better first step than four full courses.
+**Add instruction** where the curriculum expects someone to reason about security, ethics, accessible design and graphics with little preparation. Brief guided units tied to the service or graphics exercise are a better first step than four full courses.
 
 **Choose work from existing material** where the main resource already teaches the missing skill. Start with data structures and algorithm correctness, operating system protection and application protocols. These decisions affect what counts as finishing a subject.
 
@@ -20,11 +20,11 @@
 
 ## Where the common foundation stands
 
-Area links open the relevant CS2023 chapter. The middle column describes the current guide. The last column proposes work to add or make explicit. Reuse the main resource where possible. An example task shows how to test an ability without prescribing an entire extra course.
+Area links open the relevant CS2023 chapter. The middle column describes the current curriculum. The last column proposes work to add or make explicit. Reuse the main resource where possible. An example task shows how to test an ability without prescribing an entire extra course.
 
 ### Reasoning and programming
 
-| Area | Evidence in the guide | What remains to show |
+| Area | Evidence in the curriculum | What remains to show |
 | --- | --- | --- |
 | [Mathematical and statistical foundations](https://ieeecs-media.computer.org/media/education/reports/CS2023.pdf#page=186) | Epp chapters 2–11, induction, a path probability, resampling and geometric transformations. | Check conditional probability, expectation, variance, continuous distributions and sampling behavior. Interpret a confidence interval. Explain a dot product and what solving a linear system means. |
 | [Algorithms and theory](https://ieeecs-media.computer.org/media/education/reports/CS2023.pdf#page=88) | Traversal, cost and an undecidability proof. | Choose between hashing and a balanced tree under changing requirements. Justify correctness with an invariant. Compare greedy and dynamic approaches. Match a grammar to a machine. [6.006](https://ocw.mit.edu/courses/6-006-introduction-to-algorithms-spring-2020/pages/calendar/) and [18.404J](https://ocw.mit.edu/courses/18-404j-theory-of-computation-fall-2020/pages/calendar/) already cover much of this ground. |
@@ -34,7 +34,7 @@ Area links open the relevant CS2023 chapter. The middle column describes the cur
 
 ### Machines, data and communication
 
-| Area | Evidence in the guide | What remains to show |
+| Area | Evidence in the curriculum | What remains to show |
 | --- | --- | --- |
 | [Architecture](https://ieeecs-media.computer.org/media/education/reports/CS2023.pdf#page=101) | [Nand to Tetris 1–6](https://www.nand2tetris.org/course), CPU state, assembly and caches. | Explain signed and floating-point representation, address translation and interrupt-driven I/O. Contrast an interrupt with polling. |
 | [Systems fundamentals](https://ieeecs-media.computer.org/media/education/reports/CS2023.pdf#page=292) | Hardware components, cache misses, memory constraints and failure scenarios. | Trace a request across layers. Predict a bottleneck, measure it, then defend a scheduling, isolation or redundancy choice under a different workload. |
@@ -45,7 +45,7 @@ Area links open the relevant CS2023 chapter. The middle column describes the cur
 
 ### Design, people and professional responsibility
 
-| Area | Evidence in the guide | What remains to show |
+| Area | Evidence in the curriculum | What remains to show |
 | --- | --- | --- |
 | [Software engineering](https://ieeecs-media.computer.org/media/education/reports/CS2023.pdf#page=239) | Regression test and design note. | Trace a requirement to a design choice and acceptance test. Review a real change with another developer, resolve a disagreement and show what changed in version control. Prior collaborative work can supply evidence. |
 | [Security](https://ieeecs-media.computer.org/media/education/reports/CS2023.pdf#page=257) | A cross-user access check. | Identify assets, trust boundaries and threats. Distinguish authentication from authorization. Justify least privilege, safe input handling and appropriate use of existing cryptographic protections. Test that the controls work and explain residual risk. |
@@ -71,7 +71,7 @@ Area links open the relevant CS2023 chapter. The middle column describes the cur
 
 ## Recommendations at the time of the audit
 
-1. **Keep the short guide.** Before marking a subject complete, check the relevant rows above. Use existing assignments where possible. Write down only the abilities that remain uncertain.
+1. **Keep the short curriculum.** Before marking a subject complete, check the relevant rows above. Use existing assignments where possible. Write down only the abilities that remain uncertain.
 2. **Include single-variable calculus in the proposed trunk.** This follows the learner’s university benchmark. Cover rates, accumulation, approximation and series, with a refresher in functions and trigonometry where needed. [MIT 18.01SC](https://ocw.mit.edu/courses/18-01sc-single-variable-calculus-fall-2010/pages/syllabus/) offers problems with solutions. Revisit multivariable work for a quantitative specialization. Neither is an entry requirement for the logic pilot.
 3. **Require depth somewhere while leaving the choice open.** Develop one project through requirements, competing designs, implementation, measurements, failure analysis and revision. Seek critique at a design decision and again at the end when possible. A solo project cannot establish collaborative skill. Use a separate reviewed change if necessary and leave feedback optional for ordinary progress.
 

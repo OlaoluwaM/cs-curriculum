@@ -5,7 +5,7 @@ description: >-
   educational requirements for a subject, unit or topic, or suggest resources
   that do. The requirements come from CS2023, ABET and the curricula already
   compared in research/. Use when the learner asks to check, validate, find or
-  compare a study resource for the guide.
+  compare a study resource for the curriculum.
 argument-hint: "<subject | unit | topic> [resource to check]"
 ---
 
@@ -41,7 +41,7 @@ text, the contents page only, or a third party's account.
 
 Also check:
 
-- its prerequisites against what the guide teaches before it;
+- its prerequisites against what the curriculum teaches before it;
 - exercises with answers or tests the learner can use without enrolling;
 - the edition, the link and access;
 - a few independent reviews, including critical ones.

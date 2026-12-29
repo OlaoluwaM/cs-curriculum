@@ -3,7 +3,7 @@
 Each check below was run with the
 [resource-audit skill](../.agents/skills/resource-audit/SKILL.md) on
 29 December 2026. All pages were read that day unless noted. Each section
-opens with its status and says whether [the guide](../curriculum.pdf)
+opens with its status and says whether [the curriculum](../curriculum.pdf)
 changed. The main check of the listed books is in
 [book-verification.md](book-verification.md).
 
@@ -12,7 +12,7 @@ rating rests on a contents page, not the text.
 
 ## Type theory branch: which resource?
 
-**Status.** Suggestion made. No decision. The guide is unchanged.
+**Status.** Suggestion made. No decision. The curriculum is unchanged.
 
 ### Requirements
 
@@ -91,7 +91,7 @@ fill TAPL's two partial topics without a supplement here.
 
 ## *Logic for Programmers*: where does it fit?
 
-**Status.** Checked. The guide now lists it in its notes as an optional
+**Status.** Checked. The curriculum now lists it in its notes as an optional
 opener for the Formal methods branch. The branch's primary resource is still
 to be chosen.
 
@@ -179,7 +179,7 @@ which formal method to use. These are anecdotes.
 ## C before Computer systems: which book?
 
 **Status.** Decided by the learner on 29 December 2026: King first, Kernighan
-and Ritchie as the fallback. The guide is updated. This supersedes listing
+and Ritchie as the fallback. The curriculum is updated. This supersedes listing
 fix 10 in the [book check](book-verification.md), which named *Modern C*.
 
 ### Requirements

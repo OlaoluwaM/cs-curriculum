@@ -1,6 +1,6 @@
 # Choosing a starting point for independent CS study
 
-Checked 28 December 2026. [Working guide](../curriculum.pdf) · [How practice can show understanding](educational-models.md)
+Checked 28 December 2026. [Working curriculum](../curriculum.pdf) · [How practice can show understanding](educational-models.md)
 
 **Earlier recommendation.** The [current plan](../curriculum.pdf) starts with a logic trial for experienced programmers. The following proposal predates that choice.
 

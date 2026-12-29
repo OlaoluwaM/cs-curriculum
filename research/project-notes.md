@@ -29,7 +29,7 @@ examples, and the AI book introduces them in §4.8.3. See the
 
 Professors, engineers and independent learners can help by reviewing
 even one subject they know well. Open a GitHub issue or send feedback
-directly to the person who shared the guide. Mention the version and
+directly to the person who shared the curriculum. Mention the version and
 subject, then describe one concrete concern.
 
 - **Prerequisites.** Where would you expect a learner to get stuck?
@@ -75,7 +75,7 @@ earlier drafts. Use [curriculum.typ](../curriculum.typ) for the current plan.
 - **Listings.** Ten fixes from the [book check](book-verification.md)
   were applied, with four cross-references between core books. The
   PostgreSQL note (fix 9) was then withdrawn, so nine remain.
-- **Structure.** The guide has a core section, a branches section and
+- **Structure.** The curriculum has a core section, a branches section and
   notes grouped by subject. Each branch names the subjects it should follow. The column is
   "Primary resource" so a cell can name a book and its practice.
 - **Parallel and distributed computing.** No new core unit. Rejected
@@ -105,7 +105,7 @@ Open questions:
 - **Branches.** Formal methods and type theory are listed with no resource yet.
   [Resource checks](resource-checks.md) holds a suggestion for type theory
   (*Types and Programming Languages*, with PLFA as the alternative), which
-  is not decided. *Logic for Programmers* is now a note in the guide, as an
+  is not decided. *Logic for Programmers* is now a note in the curriculum, as an
   optional opener for formal methods.
 - **C before Computer systems.** King's *C Programming: A Modern Approach*
   replaces *Modern C*, with Kernighan and Ritchie as the fallback. The
@@ -129,7 +129,7 @@ Open questions:
   weak, and its body was not read. See the book check.
 - **Chapter ranges.** Proposed in the book check. Not adopted.
 
-## Keeping the guide current
+## Keeping the curriculum current
 
 Edit only [curriculum.typ](../curriculum.typ) to change the plan. To mark
 progress, change a subject name to `#strike[Architecture]` when you can explain
