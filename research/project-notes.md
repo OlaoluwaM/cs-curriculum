@@ -44,16 +44,26 @@ The next revision will weigh feedback alongside actual study experience.
 
 ## Where to resume
 
-Try a small study session with Epp
-(5th edition) §2.3. Try exercises 6 and 22, then check your reasoning
-against Appendix B. After a break, try 7 and 25 without consulting the
-earlier solutions. Did the first pair give you enough feedback to solve
-the second independently?
+Test the [stopping rule](design-principles.md#3-decide-what-counts-as-enough-before-starting-the-exercises)
+in Epp (5th edition). Start with §2.3. Try the proof pair when you reach §4.2.
 
-For a second check, try a direct proof in Epp §4.1. Explain the key
-step, then try a related claim a week later without the solution.
-This tests whether the same stopping rule works when a truth table
-cannot check your reasoning.
+| Skill | First exercise | Follow-up |
+| --- | --- | --- |
+| Test an argument’s validity with a truth table | §2.3, 6 | §2.3, 7 |
+| Identify the rule of inference or the logical error | §2.3, 24 | §2.3, 25 |
+| Construct a direct proof | §4.2, 1 | §4.2, 6 |
+
+For each pair, attempt the first exercise, check your reasoning against
+Appendix B and work through any mistakes. Save the follow-up for a later
+session. Solve it without help, explain why your reasoning works, then
+check Appendix B.
+
+If you can solve and explain the follow-up independently, move on even
+with similar exercises left unfinished. If you get stuck or make a mistake,
+revisit the missed step and try another problem that tests the same skill.
+
+Did you feel comfortable leaving similar exercises unfinished? Did later
+work reveal a gap you missed?
 
 ## How the plan took shape
 
