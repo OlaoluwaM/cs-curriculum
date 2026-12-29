@@ -1,6 +1,6 @@
 // Studying computer science
 //
-// This file is the source of the guide. Build the PDF with
+// This file is the source of the curriculum. Build the PDF with
 //
 //     typst compile --pdf-standard ua-1 curriculum.typ
 //
@@ -50,20 +50,16 @@
   [Felleisen et al., 2nd ed.],
 
   [Logic and proof],
-  [#link(
-    "https://www.cengage.com/c/discrete-mathematics-with-applications-5e-epp/9781337694193/",
-  )[Discrete Mathematics with Applications]],
-  [Epp, 5th ed., ch. 1–4],
+  [#link("https://www.cengage.com/c/discrete-mathematics-with-applications-5e-epp/9781337694193/")[Discrete Mathematics with Applications], #box[ch. 1–4]],
+  [Epp, 5th ed.],
 
   [Architecture],
-  [#link("https://www.nand2tetris.org/book")[The Elements of Computing Systems], ch. 1–6],
+  [#link("https://www.nand2tetris.org/book")[The Elements of Computing Systems], #box[ch. 1–6]],
   [Nisan & Schocken, 2nd ed.],
 
   [Discrete structures],
-  [#link(
-    "https://www.cengage.com/c/discrete-mathematics-with-applications-5e-epp/9781337694193/",
-  )[Discrete Mathematics with Applications]],
-  [Epp, 5th ed., ch. 5–11],
+  [#link("https://www.cengage.com/c/discrete-mathematics-with-applications-5e-epp/9781337694193/")[Discrete Mathematics with Applications], #box[ch. 5–11]],
+  [Epp, 5th ed.],
 
   [Algorithms], [#link("https://www.algorithmsilluminated.org/")[Algorithms Illuminated]], [Roughgarden, omnibus],
 
@@ -85,9 +81,11 @@
 
   [Software security],
   [#link("https://nostarch.com/designing-secure-software/")[Designing Secure Software]],
-  [Loren Kohnfelder],
+  [Kohnfelder],
 
-  [Databases], [#link("https://www.db-book.com/")[Database System Concepts]], [Silberschatz et al., 7th ed.],
+  [Databases],
+  [#link("https://www.db-book.com/")[Database System Concepts], with #link("https://app.codecrafters.io/courses/sqlite/overview")[CodeCrafters’ Build your own SQLite] alongside #box[ch. 12–16]],
+  [Silberschatz et al., 7th ed.],
 
   [Programming languages],
   [#link("https://www.plai.org/")[Programming Languages: Application and Interpretation]],
@@ -112,12 +110,12 @@ Optional. Take a branch at a natural break, after the subjects it builds on.
   columns: (auto, 2fr, 1.1fr, 1.1fr),
   table.header[Branch][Primary resource][Author and edition][Take after],
   [Distributed systems],
-  [#link("https://dataintensive.net/")[Designing Data-Intensive Applications], with the #link("https://pdos.csail.mit.edu/6.824/")[MIT 6.5840 labs]],
+  [#link("https://martin.kleppmann.com/2026/03/24/designing-data-intensive-applications-2e.html")[Designing Data-Intensive Applications], with the #link("https://pdos.csail.mit.edu/6.824/")[MIT 6.5840 labs]],
   [Kleppmann & Riccomini, 2nd ed.],
   [Databases],
 
   [Compilers],
-  [#link("https://craftinginterpreters.com/")[Crafting Interpreters], optionally with #link("https://www.nand2tetris.org/book")[The Elements of Computing Systems], #box[ch. 7–11]],
+  [#link("https://craftinginterpreters.com/")[Crafting Interpreters], optionally with #link("https://app.codecrafters.io/courses/interpreter/overview")[CodeCrafters’ Build your own Interpreter] for #box[ch. 4–13], #link("https://www.nand2tetris.org/book")[The Elements of Computing Systems], #box[ch. 7–11], and #link("https://github.com/IUCompilerCourse/Essentials-of-Compilation")[Essentials of Compilation] (Racket edition)],
   [Nystrom],
   [Programming languages, Computer systems],
 
@@ -149,7 +147,7 @@ Optional. Take a branch at a natural break, after the subjects it builds on.
 
 === Computer systems
 
-- Before starting, use #link("https://gustedt.gitlabpages.inria.fr/modern-c/")[Modern C] chapters 1–7, 11 and 13 to learn arrays, pointers and memory allocation.
+- Before starting, learn C from King’s #link("http://knking.com/books/c2/index.html")[C Programming: A Modern Approach] (2nd ed.), chapters 1–17 and 20. If it does not suit, fall back on Kernighan & Ritchie’s #link("https://www.cs.princeton.edu/~bwk/cbook.html")[The C Programming Language] (2nd ed.).
 - Use the North American edition (ISBN 0-13-409266-X). The #link("https://csapp.cs.cmu.edu/3e/errata.html")[authors say] the Global Edition’s problems have many errors. A 4th edition is due in spring 2027.
 - Scheduling and cache coherence come in operating systems (OSTEP ch. 7–10).
 
@@ -182,5 +180,6 @@ Optional. Take a branch at a natural break, after the subjects it builds on.
 
 === Everything else
 
-- *Calculus.* Optional. Though, Hefferon lists one semester as a prerequisite but uses derivatives only in a few examples. The AI book introduces derivatives in §4.8.3 and uses them in chapters 7–8.
+- *Calculus.* Optional. Hefferon lists one semester as a prerequisite but uses derivatives only in a few examples. The AI book introduces derivatives in §4.8.3 and uses them in chapters 7–8.
+- *Formal methods.* Wayne’s #link("https://logicforprogrammers.com/")[Logic for Programmers] is a good optional opener, after Logic and proof. It surveys the tools but goes deep on none.
 - *Scope.* Human–computer interaction, graphics, deeper software engineering and specialization are deferred.
