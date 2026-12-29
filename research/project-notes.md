@@ -2,23 +2,27 @@
 
 **v0.1.0 · Draft for feedback**
 
-[Read the curriculum](../curriculum.md) · [Open the one-page PDF](../curriculum.pdf)
+[Read the curriculum](../curriculum.pdf) · [Edit the source](../curriculum.typ)
 
 This is a self-study plan for a working software engineer who wants to
-understand computation and build reliable systems. It gives 15 subjects
-a suggested order and one primary book each. The probability unit builds
-on Epp with selected sections from OpenIntro. For software security,
+understand computation and build reliable systems. It gives 15 core
+subjects a suggested order and one primary resource each, and lists
+optional branches with the subjects each should follow. The probability unit builds
+on Epp with selected sections from Tsun’s probability text. For software security,
 you can take LFD121 in place of the book.
 
 The plan draws on undergraduate curricula and CS2023. It makes no claim
 of degree equivalence. The [coverage audit](chapter-audit.md)
 shows where the books address the 17 CS2023 areas and what remains open.
+The [book check](book-verification.md) tests each book against its slot.
 Human–computer interaction, graphics, detailed software engineering and
-specialization are deferred. Professional ethics remains an open gap.
+specialization are deferred. Parallel and distributed computing is partial in the core. Professional
+ethics remains an open gap.
 
 Before computer systems, check your C skills with arrays, pointers and
-memory allocation. A separate calculus course is optional, though Hefferon
-assumes one semester and the AI book uses derivatives. See the
+memory allocation. A separate calculus course is optional. Hefferon lists
+one semester as a prerequisite but uses derivatives only in a few
+examples, and the AI book introduces them in §4.8.3. See the
 [prerequisite notes](chapter-audit.md#prerequisites) for details.
 
 ## Feedback before v1.0
@@ -40,12 +44,11 @@ The next revision will weigh feedback alongside actual study experience.
 
 ## Where to resume
 
-If you already program, try a small study session with Epp
+Try a small study session with Epp
 (5th edition) §2.3. Try exercises 6 and 22, then check your reasoning
 against Appendix B. After a break, try 7 and 25 without consulting the
 earlier solutions. Did the first pair give you enough feedback to solve
-the second independently? If you are new to programming, start with
-*How to Design Programs*.
+the second independently?
 
 For a second check, try a direct proof in Epp §4.1. Explain the key
 step, then try a related claim a week later without the solution.
@@ -56,26 +59,74 @@ cannot check your reasoning.
 
 - [Design principles](design-principles.md) and [the trunk, branches and prerequisites](../CONTEXT.md)
 - [Why these resources](book-selection.md) and [what their chapters cover](chapter-audit.md)
+- [Whether each book meets its slot](book-verification.md)
 - [What a curriculum does](curriculum.md) and [how practice can show understanding](educational-models.md)
 - [Comparison of study models, public paths and university requirements](comparison.md)
 
 The [first proposal review](phase-6-review.md) and
 [earlier undergraduate audit](undergraduate-coverage.md) explain
 past decisions. Their reading lists and project suggestions belong to
-earlier drafts. Use [curriculum.md](../curriculum.md) for the current plan.
+earlier drafts. Use [curriculum.typ](../curriculum.typ) for the current plan.
+
+## Decisions after the book check · 29 December 2026
+
+- **Audience.** The plan is written for one learner, its author. The
+  "Start here" paragraph was removed for that reason.
+- **Listings.** Ten fixes from the [book check](book-verification.md)
+  were applied, with four cross-references between core books.
+- **Structure.** The guide has a core section, a branches section and
+  notes grouped by subject. Each branch names the subjects it should follow. The column is
+  "Primary resource" so a cell can name a book and its practice.
+- **Parallel and distributed computing.** No new core unit. Rejected
+  because the core books already cover concurrency, and a full unit is a
+  specialization. Distributed systems is a branch after databases, using
+  *Designing Data-Intensive Applications* with the MIT 6.5840 labs. The
+  second edition was not read. The first edition has no exercises, which
+  is why the labs are listed.
+- **Software security.** Stays practical and shallow.
+- **Artificial intelligence.** Left as is.
+- **Shell scripting and generics.** Set aside as not important here.
+- **Page length.** No longer a constraint. The notes start on page two.
+
+Open questions:
+
+- **Probability.** Selected sections of Tsun’s *Probability & Statistics
+  with Applications to Computing* replaced the OpenIntro sections. They
+  need no calculus and close the discrete gaps. Continuous distributions
+  and maximum likelihood stay open, because they need calculus, which is
+  deferred. Harchol-Balter’s *Introduction to Probability for Computing*
+  was the rejected option: no answers to its exercises, and its discrete
+  chapters use infinite series.
+- **Computation theory.** The contents of Sipser show no context-sensitive
+  level of the Chomsky hierarchy. Unverified, since the text was not read.
+- **Databases.** Data life cycle, privacy and ownership were not found.
+  Unverified for the same reason.
+- **Branches.** Formal methods and type theory are listed with no resource yet.
+- **Compilers branch.** Added on 29 December 2026 after a comparison with
+  [Teach Yourself CS](https://teachyourselfcs.com/#languages), whose pick is
+  *Crafting Interpreters*. PLAI sets parsing aside and has no bytecode or
+  code generation. Nand to Tetris ch. 7–11 is the optional supplement.
+  *Crafting Interpreters* was checked from its contents page only.
+- **How to Solve It.** Added as an algorithms note at the learner's request,
+  following Teach Yourself CS. It fills no coverage gap. Not checked.
+- **Chapter ranges.** Proposed in the book check. Not adopted.
 
 ## Keeping the guide current
 
-Edit only [curriculum.md](../curriculum.md) to change the plan. To mark
-progress, change a subject name to `~~Architecture~~` when you can explain
+Edit only [curriculum.typ](../curriculum.typ) to change the plan. To mark
+progress, change a subject name to `#strike[Architecture]` when you can explain
 and apply its central ideas to fresh problems independently. Git records the changes.
 Keep day-to-day notes and review cards in the tools you already use.
 
-Run [curriculum-to-pdf.sh](../curriculum-to-pdf.sh) after each change to the
-curriculum. The script uses Pandoc and Typst. From the repository root, run
+Rebuild the PDF after each change to the curriculum. The build uses Typst
+alone and fails if the PDF breaks the PDF/UA-1 accessibility standard. From
+the repository root, run
 
 ```sh
-./curriculum-to-pdf.sh
+typst compile --pdf-standard ua-1 curriculum.typ
 ```
 
-Check the result and commit the Markdown and PDF together.
+In VS Code, the Tinymist extension rebuilds the PDF on every save. The
+settings are in `.vscode/settings.json`.
+
+Check the result and commit the Typst source and PDF together.

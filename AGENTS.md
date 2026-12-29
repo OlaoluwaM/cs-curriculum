@@ -2,8 +2,9 @@
 
 Help the learner decide what kind of education is worth sustaining alongside
 work. The working principles and format are agreed. The subject sequence
-and study materials remain provisional. Edit [curriculum.md](curriculum.md)
-and run `./curriculum-to-pdf.sh` to rebuild [curriculum.pdf](curriculum.pdf).
+and study materials remain provisional. Edit [curriculum.typ](curriculum.typ)
+and run `typst compile --pdf-standard ua-1 curriculum.typ` to rebuild
+[curriculum.pdf](curriculum.pdf).
 Keep research and private study notes separate from the plan. The learner
 writes the root README.md. Leave it to them unless they ask for an edit.
 
@@ -12,8 +13,7 @@ writes the root README.md. Leave it to them unless they ask for an edit.
 Read the [project notes](research/project-notes.md) and
 [design principles](research/design-principles.md). For the interview and
 latest handoff, look for `learner-profile.md` in the Agent Context session
-folder `Sessions/CS Curriculum/`. Until the move is complete, use the
-ignored `private/` folder in this project.
+folder `Sessions/CS Curriculum/`.
 Never infer personal details from a missing file.
 Update the resume point when it changes. Preserve decisions, reasons, rejected
 options and open questions concisely. Avoid transcripts and empty templates.

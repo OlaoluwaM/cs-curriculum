@@ -1,8 +1,8 @@
 # Choosing a starting point for independent CS study
 
-Checked 28 December 2026. [Working guide](../curriculum.md) · [How practice can show understanding](educational-models.md)
+Checked 28 December 2026. [Working guide](../curriculum.pdf) · [How practice can show understanding](educational-models.md)
 
-**Earlier recommendation.** The [current plan](../curriculum.md) starts with a logic trial for experienced programmers. The following proposal predates that choice.
+**Earlier recommendation.** The [current plan](../curriculum.pdf) starts with a logic trial for experienced programmers. The following proposal predates that choice.
 
 Use the existing [Teach Yourself CS](https://teachyourselfcs.com/) overview. Keep any current unit intact. At the next break, try one of its own architecture suggestions, [Nand to Tetris Project 1](https://www.nand2tetris.org/project01). The guide explicitly allows a different order. This tests the value of reading and building together without committing to a new curriculum.
 

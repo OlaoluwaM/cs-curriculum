@@ -1,6 +1,6 @@
 # What changed after two curriculum reviews
 
-28 December 2026 · Historical review of the two-page proposal · [Current plan](../curriculum.md) · [Agreed principles](design-principles.md)
+28 December 2026 · Historical review of the two-page proposal · [Current plan](../curriculum.pdf) · [Agreed principles](design-principles.md)
 
 **Recommendation.** Try a small piece of the plan before committing to the sequence. The most useful question is whether carefully chosen problems give enough feedback to move on when a book offers many more.
 

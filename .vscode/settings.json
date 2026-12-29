@@ -1,0 +1,6 @@
+{
+  // Rebuild curriculum.pdf every time curriculum.typ is saved (Tinymist extension).
+  "tinymist.exportPdf": "onSave",
+  // Fail the build if the PDF breaks the PDF/UA-1 accessibility standard.
+  "tinymist.typstExtraArgs": ["--pdf-standard", "ua-1"]
+}

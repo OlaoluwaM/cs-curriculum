@@ -1,6 +1,8 @@
 # What the primary books cover
 
-28 December 2026 · [One-page guide](../curriculum.md) with the latest subject revisions · [Earlier proposal](undergraduate-coverage.md)
+28 December 2026 · [One-page guide](../curriculum.pdf) with the latest subject revisions · [Earlier proposal](undergraduate-coverage.md)
+
+*The guide changed on 29 December 2026 after the [book check](book-verification.md). Where this audit quotes the guide's probability sections, calculus note or C preparation, it reflects the 28 December version.*
 
 **Keep the guide for the trial.** The strongest gain is databases. The book takes the learner from SQL through storage, query plans and crash recovery. Theory already had a strong source. Most networking, protection and performance questions can be answered from the chosen books. Graphics and human–computer interaction are deliberately deferred. Both remain gaps in undergraduate coverage, alongside teamwork, professional responsibilities and comparing platforms.
 
