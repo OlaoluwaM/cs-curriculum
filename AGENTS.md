@@ -39,6 +39,10 @@ Check primary sources and reviews directly. Cite URLs and dates near claims.
 Distinguish definitions, evidence, limitations and recommendations. Use
 independent research agents when useful, verify their claims and synthesize.
 
+To find or check a study resource for a subject, unit or topic, run
+[resource-audit](.agents/skills/resource-audit/SKILL.md). It is checked into
+this repository. Do not install a global copy.
+
 ## Records and boundaries
 
 Keep personal records out of both repositories' Git histories. Verify
