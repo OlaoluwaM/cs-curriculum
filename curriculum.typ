@@ -8,8 +8,8 @@
 //
 //     typst watch --pdf-standard ua-1 curriculum.typ
 //
-// In VS Code the Tinymist extension rebuilds the PDF on save
-// (see .vscode/settings.json).
+// VS Code starts the "Watch curriculum PDF" task on folder open.
+// Tinymist handles live preview only.
 // To mark a subject as done, strike its name: #strike[Architecture]
 
 // ---------- Styling ----------

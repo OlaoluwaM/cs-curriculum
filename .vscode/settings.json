@@ -1,6 +1,6 @@
 {
-  // Rebuild curriculum.pdf every time curriculum.typ is saved (Tinymist extension).
-  "tinymist.exportPdf": "onSave",
+  // Keep Tinymist for preview. The Typst CLI task writes the PDF checked by Git to avoid conflicts with the pre-commit hook we've set up
+  "tinymist.exportPdf": "never",
   // Fail the build if the PDF breaks the PDF/UA-1 accessibility standard.
   "tinymist.typstExtraArgs": ["--pdf-standard", "ua-1"]
 }

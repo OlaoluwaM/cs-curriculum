@@ -154,8 +154,14 @@ the repository root, run
 typst compile --pdf-standard ua-1 curriculum.typ
 ```
 
-In VS Code, the Tinymist extension rebuilds the PDF on every save. The
-settings are in `.vscode/settings.json`.
+In VS Code, the [Watch curriculum PDF task](../.vscode/tasks.json) starts
+the Typst CLI when you open the trusted folder with automatic tasks enabled.
+To start it manually, use **Tasks: Run Task** → **Watch curriculum PDF**.
+Tinymist keeps the live preview. Its [PDF export is disabled](../.vscode/settings.json)
+because its output can differ from the CLI build the hook checks.
+
+Outside VS Code, run `typst watch --pdf-standard ua-1 curriculum.typ` from
+the repository root to rebuild on save.
 
 Check the result and commit the Typst source and PDF together.
 To enable the [pre-commit check](../.githooks/pre-commit) once per clone, run
