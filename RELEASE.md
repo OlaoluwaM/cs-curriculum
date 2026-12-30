@@ -14,6 +14,7 @@ Ensure the chosen tag is not already in use
 
 ```sh
 tag=v0.1.0
+summary="..."
 git tag --list "$tag"
 ```
 
