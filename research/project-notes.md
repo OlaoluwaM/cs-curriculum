@@ -158,3 +158,13 @@ In VS Code, the Tinymist extension rebuilds the PDF on every save. The
 settings are in `.vscode/settings.json`.
 
 Check the result and commit the Typst source and PDF together.
+To enable the [pre-commit check](../.githooks/pre-commit) once per clone, run
+
+```sh
+git config --local core.hooksPath .githooks
+```
+
+When either file changes, the hook compiles the staged source and checks
+that it matches the staged PDF byte for byte. It leaves your files and
+staging area untouched. If an editor export differs, rebuild with the
+Typst command above. Typst versions and installed fonts can affect the output.

@@ -1,0 +1,27 @@
+#!/usr/bin/env bash
+set -euo pipefail
+
+changed=$(git diff --cached --name-only -- curriculum.typ curriculum.pdf)
+if [[ -z $changed ]]; then
+    exit 0
+fi
+
+if ! git cat-file -e :curriculum.typ || ! git cat-file -e :curriculum.pdf; then
+    echo "Both curriculum.typ and curriculum.pdf must be present in the commit." >&2
+    exit 1
+fi
+
+# Compile the staged source and compare Git blob IDs without writing any files.
+expected=$(git show :curriculum.typ |
+    typst compile --pdf-standard ua-1 --format pdf - - |
+    git hash-object --stdin)
+staged=$(git rev-parse :curriculum.pdf)
+
+if [[ $expected != "$staged" ]]; then
+    cat >&2 <<'EOF'
+The staged curriculum.pdf does not match the staged curriculum.typ.
+Rebuild with: typst compile --pdf-standard ua-1 curriculum.typ
+Review and stage the matching source and PDF before retrying.
+EOF
+    exit 1
+fi

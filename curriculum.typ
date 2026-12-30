@@ -13,7 +13,8 @@
 // To mark a subject as done, strike its name: #strike[Architecture]
 
 // ---------- Styling ----------
-#set document(title: "Studying computer science")
+// Omit timestamps so the pre-commit hook can compare PDF builds.
+#set document(title: "Studying computer science", date: none)
 #let ink = black
 #let bar = luma(20%) // table header row
 #let stripe = luma(95%) // alternate table rows
